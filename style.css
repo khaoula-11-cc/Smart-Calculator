@@ -1,1 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #10101f, #202044, #301b50);
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 28px;
+    background: rgba(25, 25, 45, 0.95);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: white;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+#themeBtn {
+    background: #343454;
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.display {
+    background: #111122;
+    border-radius: 18px;
+    padding: 20px;
+    min-height: 110px;
+    margin-bottom: 22px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+#history {
+    color: #9292ad;
+    font-size: 14px;
+    min-height: 22px;
+}
+
+#screen {
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.buttons button {
+    height: 62px;
+    border: none;
+    border-radius: 16px;
+    background: #292943;
+    color: white;
+    font-size: 21px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background: #41416a;
+    transform: translateY(-2px);
+}
+
+.buttons button:active {
+    transform: scale(0.94);
+}
+
+.buttons .special {
+    background: #49305f;
+    color: #e4b8ff;
+}
+
+.buttons .operator {
+    background: #563a83;
+    color: white;
+}
+
+.buttons .equal {
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+    color: white;
+}
+
+body.light {
+    background: linear-gradient(135deg, #e0e7ff, #f3e8ff);
+}
+
+body.light .calculator {
+    background: #ffffff;
+}
+
+body.light header h1,
+body.light #screen {
+    color: #24243b;
+}
+
+body.light .display {
+    background: #f0eff8;
+}
+
+body.light .buttons button {
+    background: #e8e5f3;
+    color: #292943;
+}
+
+body.light .buttons .operator,
+body.light .buttons .equal {
+    background: #7950c8;
+    color: white;
+}
+
+body.light .buttons .special {
+    background: #e5d5fa;
+    color: #56308a;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 17px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        height: 55px;
+        font-size: 18px;
+    }
+
+    #screen {
+        font-size: 30px;
+    }
+}
